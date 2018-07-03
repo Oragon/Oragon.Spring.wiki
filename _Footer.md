@@ -1,1 +1,1 @@
-Read more at [oragon.io](oragon.io)
+Read more on [oragon.io](oragon.io)
